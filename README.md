@@ -1,22 +1,34 @@
-# ⚔️ Exadious Tanoth Companion
+<div align="center">
+  <img src="docs/brand/exadious.png" width="136" alt="Exadious">
+  <h1>Exadious Tanoth Companion</h1>
+  <hr width="85%">
+  <p>Manage your Tanoth session from a local web dashboard.</p>
+  <p>
+    <img alt="Runtime Node.js" src="https://img.shields.io/badge/Runtime-Node.js-E8212B?style=for-the-badge&amp;labelColor=1B191A">
+    <img alt="Browser Chromium" src="https://img.shields.io/badge/Browser-Chromium-242122?style=for-the-badge&amp;labelColor=B81721">
+  </p>
+  <p><a href="#-installation">Installation</a> · <a href="#-configuration">Configuration</a> · <a href="CHANGELOG.md">Changelog</a></p>
+</div>
 
-A locally hosted, headless Tanoth companion featuring a persistent browser session, a web dashboard, player information, reports, and configurable automation.
+## About the project
+
+Tanoth players can review their character and choose which activities to automate. After signing in once, reopen the dashboard to check daily results and adjust adventure priorities while the session remains valid.
+
+## Features
+
+<p align="left">
+  <img width="367" src="docs/features/en/user.svg" alt="Saved session — Reuse a local Chromium login between runs.">&nbsp;&nbsp; <img width="367" src="docs/features/en/screen.svg" alt="Dashboard — Start and stop the bot from your browser."></p>
+
+<p align="left">
+  <img width="367" src="docs/features/en/list.svg" alt="Character overview — Inspect equipment, inventory, companions and mounts.">&nbsp;&nbsp; <img width="367" src="docs/features/en/chart.svg" alt="Daily reports — Review activity and character statistics."></p>
+
+<p align="left">
+  <img width="367" src="docs/features/en/play.svg" alt="Automation — Configure adventures, PvP and dungeon runs.">&nbsp;&nbsp; <img width="367" src="docs/features/en/globe.svg" alt="Four languages — Use English, German, French or Spanish."></p>
 
 > [!WARNING]
 > This is an unofficial community project and is not affiliated with Gameforge or Tanoth. Use it at your own risk and review the applicable game rules and terms of service before using it.
 
-## ✨ Features
-
-- Headless Chromium with a reusable local login session
-- Local web dashboard for starting, stopping, and configuring the bot
-- Player, companion, equipment, inventory, and mount information
-- Daily statistics and activity reports
-- Adventure, PvP, dungeon, equipment, and inventory automation
-- English, German, French, and Spanish interface support
-
-## What the bot can do
-
-Exadious Tanoth Companion is a headless automation tool for Tanoth with a persistent browser session and a local web dashboard.
+## Activity settings
 
 ### Automation
 
@@ -206,3 +218,13 @@ npx playwright install chromium
 ## 📜 License
 
 No license has been granted yet. Unless a license file is added, all rights remain with the copyright holder.
+
+<div align="center">
+
+EXADIOUS
+
+BUILDING TOOLS. CREATING EXPERIENCES.
+
+Made with passion by Exadious.
+
+</div>

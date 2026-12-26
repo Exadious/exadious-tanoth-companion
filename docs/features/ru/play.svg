@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="367" height="86" viewBox="0 0 367 86" role="img" aria-labelledby="title detail">
+  <title id="title">Автоматизация</title>
+  <desc id="detail">Настройте приключения, PvP и подземелья.</desc>
+  <rect width="367" height="86" rx="8" fill="#181B20"/>
+  <g transform="translate(9 9)" fill="none" stroke="#E8212B" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M4 2l12 7-12 7z"/>
+  </g>
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <text x="8" y="51" font-size="16" font-weight="700" fill="#F6F8FA">Автоматизация</text>
+    <text x="8" y="75" font-size="12" fill="#A6ADBA">Настройте приключения, PvP и подземелья.</text>
+  </g>
+</svg>

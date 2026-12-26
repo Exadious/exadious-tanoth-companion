@@ -8,6 +8,7 @@
     <img alt="Browser Chromium" src="https://img.shields.io/badge/Browser-Chromium-242122?style=for-the-badge&amp;labelColor=B81721">
   </p>
   <p><a href="#-installation">Installation</a> · <a href="#-configuration">Configuration</a> · <a href="CHANGELOG.md">Changelog</a></p>
+  <p><strong>English</strong> · <a href="README.de.md">Deutsch</a> · <a href="README.fr.md">Français</a> · <a href="README.ru.md">Русский</a></p>
 </div>
 
 ## About the project
@@ -218,6 +219,10 @@ npx playwright install chromium
 ## 📜 License
 
 No license has been granted yet. Unless a license file is added, all rights remain with the copyright holder.
+
+## Contributors
+
+Exadious
 
 <div align="center">
 
